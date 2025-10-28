@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Imposter Who?</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; margin: 20px; }
+    #game, #clueSection, #voting { display: none; }
+    input, button { margin: 5px; padding: 5px; }
+  </style>
+</head>
+<body>
+  <h1> Imposter Who </h1>
+
+  <div id="setup">
+    <input id="playerName" placeholder="Your name">
+    <input id="lobbyCode" placeholder="Lobby code">
+    <button id="createBtn">Create Lobby</button>
+    <button id="joinBtn">Join Lobby</button>
+  </div>
+
+  <div id="lobby">
+    <h3>Lobby: <span id="lobbyId"></span></h3>
+    <ul id="playerList"></ul>
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <div id="game">
+    <h2>Your word: <span id="wordDisplay"></span></h2>
+    <div id="clueSection">
+      <input id="clueInput" placeholder="Enter your clue">
+      <button id="sendClueBtn">Send</button>
+    </div>
+    <div id="clueList"></div>
+  </div>
+
+  <div id="voting">
+    <h3>Vote for the imposter:</h3>
+    <div id="voteButtons"></div>
+  </div>
+
+  <div id="result"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
